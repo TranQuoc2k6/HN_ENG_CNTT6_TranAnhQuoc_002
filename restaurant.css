@@ -1,0 +1,130 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inknut Antiqua';
+}
+
+header {
+    background-color: #7D3E1A;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 130px 30px 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.logo h2 {
+    color: #DED7CC;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.logo img {
+    width: 200px;
+    height: 200px;
+}
+
+.list-header {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.list-header ul {
+    display: flex;
+    gap: 90px;
+    text-decoration: none;
+}
+
+.list-header ul li {
+    list-style: none;
+}
+
+.list-header ul li a {
+    text-decoration: none;
+    color: #DED7CC;
+}
+
+.list-header a:hover {
+    color: #FF7700;
+}
+
+main {
+    background-color: #272B33;
+    color: #DED7CC;
+    padding: 50px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+main h1 {
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+}
+
+.main-child {
+    width: 370px;
+    background-color: #291F15;
+    margin-top: 50px;
+}
+
+.main-child img {
+    width: 100%;
+    height: 290px;
+}
+
+.container {
+    display: flex;
+    gap: 100px;
+}
+
+.name-food {
+    padding: 15px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 50px;
+}
+
+.describe {
+    padding: 10px 0 30px 15px;
+}
+
+footer {
+    background-color: #272B33;
+    color: #DED7CC;
+    border-top: 5px solid #DED7CC;
+}
+
+.information-footer {
+    display: flex;
+    padding: 55px 90px 30px 105px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.support {
+    display: flex;
+    gap: 96px;
+}
+
+.information-footer h2 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 60px;
+    width: 300px;
+}
+
+.support ul li {
+    margin-left: 50px;
+}
+
+.copyright {
+    text-align: center;
+}
